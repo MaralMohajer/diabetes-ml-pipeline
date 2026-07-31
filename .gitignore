@@ -1,0 +1,17 @@
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Credentials and generated artifacts
+kaggle.json
+*.pkl
+*.joblib
+*.h5
+*.keras
